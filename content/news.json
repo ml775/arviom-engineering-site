@@ -64,10 +64,7 @@
      "h": "Уже працює"
     },
     {
-     "two": [
-      "img/news/sg50/roof-front.webp",
-      "img/news/sg50/roof-back.webp"
-     ],
+     "img": "img/news/sg50/roof-wide.webp",
      "cap": "Шлюз SG50 на даху: сонячна панель, антена і шлюз на одній щоглі. Фото: обласний водоканал"
     },
     {
@@ -95,8 +92,8 @@
      "h": "Під капотом: шлюз SG50"
     },
     {
-     "img": "img/news/sg50/sg50.webp",
-     "cap": "Шлюз SG50. Зображення пристрою: Milesight"
+     "img": "img/news/sg50/sg50-roof.webp",
+     "cap": "Шлюз SG50 на тильному боці сонячної панелі. Фото: обласний водоканал"
     },
     {
      "facts": [
